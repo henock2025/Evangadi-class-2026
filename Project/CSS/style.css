@@ -1,104 +1,156 @@
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
 body {
-  background: #f3f3f3;
-  font-family: "Poppins", sans-serif;
-  color: #34383d;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #333;
+  margin: 0;
 }
 
-img {
+/* Header */
+.header {
+  background: #205f79;
+  padding: 12px 20px 15px;
+  text-align: center;
+  color: white;
+}
+
+/* Header title */
+.header h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+/* Full-width banner */
+.banner {
+  width: 100%;
+}
+
+/* Banner image */
+.banner img {
+  width: 100%;
   display: block;
+}
+
+/* Main content area */
+.content {
+  width: 80%;
+  max-width: 1000px;
+  margin: 54px auto 47px;
+}
+
+/* Puppy rows */
+.top-row,
+.bottom-row {
+  display: flex;
+  gap: 10px;
+}
+
+/* Space below the top row */
+.top-row {
+  margin-bottom: 37px;
+}
+
+/* Puppy image boxes */
+.box,
+.missing-box {
+  flex: 1;
+  min-width: 0;
+}
+
+.box {
+  background: white;
+}
+
+/* Images */
+.image-box img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
 }
 
-.header,
-.footer {
-  background: #245f79;
-  color: white;
-  text-align: center;
-}
-
-.header {
-  min-height: 94px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.hero {
-  width: 100%;
-  height: 390px;
-}
-
-.content {
-  max-width: 1060px;
-  margin: 0 auto;
-  padding: 70px 0;
-}
-
-.top-row,
-.bottom-row {
-  width: 90%;
-  margin: 0 auto;
-  display: grid;
-}
-
-.top-row {
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-}
-
-.bottom-row {
-  grid-template-columns: repeat(2, 1fr);
-  gap: 70px;
-}
-
+/* Keep the top puppy boxes the same size */
 .top-row .box,
-.bottom-row .box {
-  height: 295px;
+.top-row .missing-box {
+  height: 200px;
 }
 
+/* Missing puppy box */
 .missing-box {
-  background: #ef4868;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  flex: 1;
+  align-self: stretch;
+  display: grid;
+  place-items: center;
+  background: #f14964;
+  padding: 20px;
   text-align: center;
-  font-size: 2.5rem;
-  line-height: 1.2;
 }
 
-.content h2 {
-  text-align: center;
-  margin: 50px 0;
-  font-size: 2.8rem;
+/* Missing puppy text */
+.missing-box h2 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: normal;
 }
 
+/* More puppies heading */
+.gallery-title {
+  margin: 0 0 39px;
+  text-align: center;
+  font-size: 30px;
+}
+
+/* Space between the bottom puppy images */
+.bottom-row {
+  gap: 47px;
+}
+
+/* Keep the lower puppy images the same height */
+.bottom-row .box {
+  height: 341px;
+}
+
+/* Footer */
 .footer {
-  min-height: 176px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 2rem;
-  font-weight: 700;
+  background: #205f79;
+  text-align: center;
+  padding: 60px 15px;
+  color: white;
 }
 
-@media (max-width: 860px) {
+/* Footer text */
+.footer p {
+  margin: 0;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+/* Mobile layout */
+@media (max-width: 700px) {
+  /* Stack the puppy boxes on small screens */
   .top-row,
   .bottom-row {
-    width: 92%;
-    grid-template-columns: 1fr;
-    gap: 18px;
+    flex-direction: column;
+    gap: 20px;
   }
 
-  .top-row .box,
+  /* Reduce top spacing on small screens */
+  .content {
+    margin-top: 30px;
+  }
+
+  /* Make the missing box full width on small screens */
+  .missing-box {
+    flex: 1;
+    align-self: auto;
+  }
+
+  /* Use shorter lower images on small screens */
   .bottom-row .box {
-    height: 320px;
+    height: 250px;
+  }
+
+  /* Reduce footer text size on small screens */
+  .footer p {
+    font-size: 22px;
   }
 }

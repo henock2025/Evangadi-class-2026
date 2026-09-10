@@ -1,64 +1,86 @@
 <!doctype html>
+<!-- Uses the modern HTML document type. -->
 <html lang="en">
+  <!-- Starts the page and sets English as its language. -->
   <head>
-    <!-- Step 1: Page settings. -->
     <meta charset="UTF-8" />
+    <!-- Supports standard text characters. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Makes the page responsive. -->
     <title>Puppy Lovers Page</title>
+    <!-- Sets the browser tab title. -->
 
-    <!-- Step 2: Load fonts and CSS. -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap"
-      rel="stylesheet"
-    />
+    <!-- external CSS file -->
     <link rel="stylesheet" href="CSS/style.css" />
+    <!-- Connects the page to its stylesheet. -->
   </head>
+
   <body>
-    <!-- Step 3: Page header. -->
+    <!-- header -->
     <header class="header">
-      <h1>Puppy Lovers Page</h1>
+      <!-- Holds the main page heading. -->
+      <h1>Puppy lovers page</h1>
+      <!-- Displays the page title. -->
     </header>
 
-    <!-- Step 4: Hero banner. -->
-    <section class="hero" aria-label="Puppies banner">
+    <!-- banner -->
+    <section class="banner" aria-label="Puppies banner">
+      <!-- Creates the banner section. -->
       <img src="../images/banner-puppies.jpg" alt="Three puppies in a basket" />
+      <!-- Shows the banner image. -->
     </section>
 
-    <!-- Step 5: Main gallery. -->
+    <!-- main content -->
     <main class="content">
-      <!-- Step 6: Featured puppies. -->
+      <!-- Contains the puppy gallery. -->
+      <!-- top row -->
       <section class="top-row" aria-label="Featured puppies">
+        <!-- Creates the first row. -->
         <div class="box image-box">
+          <!-- Creates the first image box. -->
           <img src="../images/puppy-1.jpg" alt="White puppy" />
+          <!-- Shows the first puppy. -->
         </div>
 
-        <div class="box missing-box">Puppy<br />missing<br />here!!</div>
+        <div class="missing-box">
+          <!-- Shows the missing puppy message. -->
+          <h2>Puppy missing here!!</h2>
+          <!-- Displays the message text. -->
+        </div>
 
         <div class="box image-box">
+          <!-- Creates the second image box. -->
           <img src="../images/puppy-2.jpg" alt="Black and white puppy" />
+          <!-- Shows the second puppy. -->
         </div>
       </section>
 
-      <!-- Step 7: Gallery title. -->
-      <h2>More Puppies</h2>
+      <!-- title for second row -->
+      <h2 class="gallery-title">More Puppies</h2>
+      <!-- Labels the next puppy row. -->
 
-      <!-- Step 8: More puppies. -->
+      <!-- bottom row -->
       <section class="bottom-row" aria-label="More puppies">
+        <!-- Creates the second row. -->
         <div class="box image-box">
+          <!-- Creates the third image box. -->
           <img src="../images/puppy-3.jpg" alt="Brown puppy" />
+          <!-- Shows the third puppy. -->
         </div>
 
         <div class="box image-box">
+          <!-- Creates the fourth image box. -->
           <img src="../images/puppy-4.jpg" alt="White puppy lying down" />
+          <!-- Shows the fourth puppy. -->
         </div>
       </section>
     </main>
 
-    <!-- Step 9: Footer credit. -->
+    <!-- footer -->
     <footer class="footer">
-      <p>Developed by: Henock</p>
+      <!-- Creates the bottom page area. -->
+      <p>Developed by:henock</p>
+      <!-- Shows the developer name. -->
     </footer>
   </body>
 </html>
