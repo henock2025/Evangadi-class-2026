@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Morrow & Mane is a considered hair studio for cuts, color, and quiet rituals."
+    />
+    <title>Morrow & Mane | Hair Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Morrow and Mane home"
+        >Morrow <span>&</span> Mane</a
+      >
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#studio">The studio</a><a href="#services">Services</a
+        ><a href="#team">The team</a>
+      </nav>
+      <a class="header-cta" href="#booking"
+        >Book a chair <span aria-hidden="true">↗</span></a
+      >
+    </header>
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Hair, considered</p>
+          <h1 id="hero-title">A little more <em>you.</em></h1>
+          <p class="hero-intro">
+            An independent hair studio for good cuts, generous color, and the
+            kind of appointment that feels like a reset.
+          </p>
+          <a class="button button-dark" href="#booking"
+            >Find your chair <span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <div class="hero-image-wrap">
+          <img
+            class="hero-image"
+            src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=85"
+            alt="Stylist working on a client's hair in a bright salon"
+          />
+          <p class="image-note">EST. 2018<br />BROOKLYN / NYC</p>
+        </div>
+      </section>
+      <section class="studio-band" id="studio" aria-label="Studio introduction">
+        <p class="section-label">01 / The studio</p>
+        <div class="studio-statement">
+          <p>
+            We believe your hair should fit your life, not the other way around.
+          </p>
+          <span>— Thoughtful hair for everyday living</span>
+        </div>
+      </section>
+      <section
+        class="services section-shell"
+        id="services"
+        aria-labelledby="services-title"
+      >
+        <div class="section-heading">
+          <p class="section-label">02 / The menu</p>
+          <h2 id="services-title">
+            Come as you are.<br /><em>Leave feeling lighter.</em>
+          </h2>
+        </div>
+        <div class="service-list">
+          <article class="service-row">
+            <div>
+              <span class="service-number">01</span>
+              <h3>The good cut</h3>
+            </div>
+            <p>
+              A considered cut, shape, and finish built around your texture.
+            </p>
+            <strong>From $85</strong>
+          </article>
+          <article class="service-row">
+            <div>
+              <span class="service-number">02</span>
+              <h3>Color, softly</h3>
+            </div>
+            <p>
+              Lived-in color and tonal gloss with room to grow out beautifully.
+            </p>
+            <strong>From $150</strong>
+          </article>
+          <article class="service-row">
+            <div>
+              <span class="service-number">03</span>
+              <h3>The full ritual</h3>
+            </div>
+            <p>
+              Cut, color, treatment, and an unhurried finish for the full reset.
+            </p>
+            <strong>From $240</strong>
+          </article>
+        </div>
+      </section>
+      <section
+        class="team section-shell"
+        id="team"
+        aria-labelledby="team-title"
+      >
+        <div class="team-image">
+          <img
+            src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=85"
+            alt="Interior of Morrow and Mane salon"
+          />
+        </div>
+        <div class="team-copy">
+          <p class="section-label">03 / Your people</p>
+          <h2 id="team-title">Good hands.<br /><em>Good energy.</em></h2>
+          <p>
+            Our small team of stylists brings a shared belief in the details:
+            the conversation before the scissors, the way a fringe settles, the
+            last look before you walk out.
+          </p>
+          <a class="text-link" href="#booking"
+            >Meet the studio <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+      <section class="booking" id="booking" aria-labelledby="booking-title">
+        <div class="booking-intro">
+          <p class="section-label">04 / Make it yours</p>
+          <h2 id="booking-title">Ready when<br /><em>you are.</em></h2>
+          <p>
+            Tell us a little about what you have in mind. We will be in touch
+            within one studio day.
+          </p>
+        </div>
+        <form class="booking-form" id="booking-form">
+          <label
+            >I'm looking for
+            <select name="service" required>
+              <option value="">Choose a service</option>
+              <option>The good cut</option>
+              <option>Color, softly</option>
+              <option>The full ritual</option>
+            </select></label
+          ><label
+            >My name
+            <input
+              type="text"
+              name="name"
+              placeholder="Your name"
+              required /></label
+          ><label
+            >My email
+            <input
+              type="email"
+              name="email"
+              placeholder="you@email.com"
+              required /></label
+          ><button class="button button-light" type="submit">
+            Send inquiry <span aria-hidden="true">↗</span>
+          </button>
+          <p class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a class="wordmark" href="#top">Morrow <span>&</span> Mane</a>
+      <p>27 Wyckoff Ave · Brooklyn, NY</p>
+      <p>Open Tue—Sat, 10—7</p>
+      <p>© 2026 Morrow & Mane</p>
+    </footer>
+  </body>
+</html>
