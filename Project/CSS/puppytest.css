@@ -39,12 +39,12 @@ body {
   gap: 10px;
 }
 
-.boxs {
+.box {
   flex: 1;
   overflow: hidden;
 }
 
-.top-row .boxs {
+.top-row .box {
   height: 199px;
 }
 
@@ -52,7 +52,7 @@ body {
   gap: 47px;
 }
 
-.bottom-row .boxs {
+.bottom-row .box {
   height: 341px;
 }
 
@@ -85,6 +85,15 @@ body {
   padding: 60px 15px;
   font-size: 30px;
   font-weight: bold;
+}
+
+/* Keyboard focus styles */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #205f79;
+  outline-offset: 2px;
 }
 
 @media (max-width: 700px) {
